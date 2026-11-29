@@ -40,6 +40,7 @@ Start small and useful. Add functionality as real needs come up; avoid overbuild
 - Support history distinguishes problems found/fixed before sale from customer-reported issues after sale.
 - Routine tasks should be generated automatically where practical. Show tasks in the dashboard and support optional browser notifications.
 - Financial entries should be created once and linked to the relevant business record, avoiding duplicate data entry.
+- Recording a PC sale should associate the buyer, record the sale, trigger relevant bookkeeping/tasks, and flag the PC's other active listings for removal. Track removal as a follow-up rather than claiming third-party listings were automatically taken down.
 - Maintain a permanent internal PC ID independent of CSC Workshop identifiers.
 
 ## Migration
@@ -48,8 +49,10 @@ CSC currently has fewer than 10 historical PCs/sales. When replacing it, migrate
 
 ## Initial rollout
 
+Keep planning lightweight. Start building once the foundation is sufficiently clear; ask the owner for decisions as real implementation questions arise.
+
 1. Test whether CSC Workshop can be embedded; otherwise link to it.
-2. Build the Business Hub foundation: PC records, customer records, issue/support history, tasks, and attachments.
+2. Build the minimum useful Business Hub foundation: PC records, customers, issues/support history, tasks, and attachments.
 3. Add inventory, purchasing, sales, capital, and financial reporting to replace CSC functionality.
 4. Add listing/marketing automation and website integration.
 
