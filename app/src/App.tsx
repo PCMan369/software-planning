@@ -101,8 +101,6 @@ function App() {
     setNotice("");
   };
 
-  const currentPage = navigation.find((item) => item.label === activeSection);
-  const activeBuilds = records.length;
 
   return (
     <div className="app-shell">
