@@ -47,6 +47,14 @@ Start small and useful. Add functionality as real needs come up; avoid overbuild
 
 CSC currently has fewer than 10 historical PCs/sales. When replacing it, migrate useful completed PC and sales records (including available buyer, specification, sale, and cost details). Old inventory and purchasing history do not need to be migrated initially.
 
+## Development workflow
+
+- Claude is the primary implementation/development agent for the application.
+- Use this repository and its decision log as the project source of truth.
+- ChatGPT can help maintain requirements, review architecture/code, and troubleshoot.
+- Keep development incremental: build a working foundation, then ask the owner for decisions only when implementation requires them.
+- The existing `app-foundation` branch is an early preview/scaffold, not a production implementation. Claude may use, revise, or replace it after inspecting the code.
+
 ## Current implementation status
 
 - Active development branch: `app-foundation`.
