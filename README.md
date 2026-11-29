@@ -25,11 +25,12 @@ Start small and useful. Add functionality as real needs come up; avoid overbuild
 3. **Inventory and purchases** — support both build-specific purchases and opportunistic buys held in general inventory. Individually track major components; allow quantities for small/miscellaneous stock. Record source, date, cost, condition, testing, notes, and assignment to a build.
 4. **Customers and inquiries** — full customer profiles for buyers and purchase history. Keep casual inquiries lightweight and optional; do not require complete lead details.
 5. **Issues and support** — preserve pre-sale problems and fixes, plus multiple post-sale support cases per PC.
-6. **Tasks and planning** — task center, recurring tasks, and automatic task creation from business events.
-7. **Marketing/listings** — support multiple selling platforms; record listing URLs, dates, prices, changes, and status. Create reminders for Google Business Profile updates when PCs are listed or sold.
-8. **Files** — upload and attach photos, receipts, reports, screenshots, and other documents to relevant PC, component, purchase, or support records.
-9. **Finances and capital** — centralized ledger; initially track Cash and Checking. Automatically create transactions from purchases, sales, expenses, and other workflows. Track transfers, contributions, withdrawals, committed funds, inventory investment, and available capital. Transfers are not expenses; inventory purchases should not be treated as immediate profit-and-loss expenses.
-10. **PC profitability** — estimated versus actual costs, target sale price, projected profit, and realized results.
+6. **Tasks and planning** — task center, recurring tasks, automatic task creation from business events, and general business planning.
+7. **Notes** — searchable business notes and ideas, plus listing-description drafts/templates; notes can be attached to PCs, customers, purchases, or other records.
+8. **Marketing/listings** — support multiple selling platforms; record listing URLs, dates, prices, changes, copy, and status. Create reminders for Google Business Profile updates when PCs are listed or sold.
+9. **Files** — upload and attach photos, receipts, reports, screenshots, and other documents to relevant PC, component, purchase, or support records.
+10. **Finances and capital** — centralized ledger; initially track Cash and Checking. Automatically create transactions from purchases, sales, expenses, and other workflows. Track transfers, contributions, withdrawals, committed funds, inventory investment, and available capital. Transfers are not expenses; inventory purchases should not be treated as immediate profit-and-loss expenses.
+11. **PC profitability** — estimated versus actual costs, target sale price, projected profit, and realized results.
 
 ## Important workflow decisions
 
