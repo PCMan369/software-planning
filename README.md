@@ -27,7 +27,7 @@ Start small and useful. Add functionality as real needs come up; avoid overbuild
 5. **Issues and support** — preserve pre-sale problems and fixes, plus multiple post-sale support cases per PC.
 6. **Tasks and planning** — task center, recurring tasks, automatic task creation from business events, and general business planning.
 7. **Notes** — searchable business notes and ideas, plus listing-description drafts/templates; notes can be attached to PCs, customers, purchases, or other records.
-8. **Marketing/listings** — support multiple selling platforms; record listing URLs, dates, prices, changes, copy, and status. Create reminders for Google Business Profile updates when PCs are listed or sold.
+8. **Marketing/listings** — support multiple selling platforms; record listing URLs, dates, prices, changes, copy, and status. When a PC is listed or sold, create a Google Business Profile reminder and prepare a PC-specific post template for review/manual publishing. Long term, investigate official Google Business Profile integration for publishing from the dashboard with user approval.
 9. **Files** — upload and attach photos, receipts, reports, screenshots, and other documents to relevant PC, component, purchase, or support records.
 10. **Finances and capital** — centralized ledger; initially track Cash and Checking. Automatically create transactions from purchases, sales, expenses, and other workflows. Track transfers, contributions, withdrawals, committed funds, inventory investment, and available capital. Transfers are not expenses; inventory purchases should not be treated as immediate profit-and-loss expenses.
 11. **PC profitability** — estimated versus actual costs, target sale price, projected profit, and realized results.
