@@ -49,7 +49,9 @@ CSC currently has fewer than 10 historical PCs/sales. When replacing it, migrate
 
 ## Development workflow
 
-- Claude is the primary implementation/development agent for the application.
+- Primary coding assistant: Claude Free in the web chat interface (not Claude Code).
+- Keep Claude prompts short and scoped to one small task; include only the relevant files and ask it to avoid broad rewrites.
+- Claude's built-in GitHub chat integration can provide selected repository files as context. Its documented workflow syncs file names and contents, but does not provide commit history, pull-request metadata, or write actions. Plan how code changes will be applied rather than assuming Claude can push commits.
 - Use this repository and its decision log as the project source of truth.
 - ChatGPT can help maintain requirements, review architecture/code, and troubleshoot.
 - Keep development incremental: build a working foundation, then ask the owner for decisions only when implementation requires them.
