@@ -1,6 +1,6 @@
 {
   "$schema": "./node_modules/wrangler/config-schema.json",
-  "name": "jacob-s-krove-business-hub",
+  "name": "jacob-skrove-business-hub",
   "main": "./worker/index.ts",
   "compatibility_date": "2026-11-28",
   "upload_source_maps": true,
