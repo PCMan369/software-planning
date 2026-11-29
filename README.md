@@ -47,6 +47,13 @@ Start small and useful. Add functionality as real needs come up; avoid overbuild
 
 CSC currently has fewer than 10 historical PCs/sales. When replacing it, migrate useful completed PC and sales records (including available buyer, specification, sale, and cost details). Old inventory and purchasing history do not need to be migrated initially.
 
+## Current implementation status
+
+- Active development branch: `app-foundation`.
+- The `app/` directory contains an early React + TypeScript + Vite interface and a Cloudflare Worker health endpoint.
+- The current screen is a front-end preview only. It has no login, database, persistent storage, or real records. Do not enter real customer or financial information.
+- Current hosting candidates: Cloudflare Workers for the app/API, D1 for structured records, and R2 for attachments. Confirm free-tier terms/limits and implement portable backups before production use.
+
 ## Initial rollout
 
 Keep planning lightweight. Start building once the foundation is sufficiently clear; ask the owner for decisions as real implementation questions arise.
